@@ -1,16 +1,23 @@
 # App Development
 
-A collection of mobile app development practice work. The `cooking app` entry is a Git submodule pointing to the recipe app project.
+Mobile app development practice (React Native / Expo). This repo is mainly
+an index plus small learning pieces:
 
-## 🛠️ Tech Stack
+| Path | Contents |
+|---|---|
+| `cooking app` | Git link to my recipe/cooking app project. There is no `.gitmodules` file in this repo, so it does not clone automatically yet — placeholder until the submodule URL is restored. |
+| `examples/CounterScreen.js` | Minimal React Native screen (state + Pressable) to drop into an Expo app |
+| `notes/react-native-basics.md` | My React Native basics notes |
 
-- **Mobile:** React Native / Expo (via the linked cooking/recipe app submodule)
+## Try the example
 
-## 📌 Notes
+```bash
+npx create-expo-app my-app
+# copy examples/CounterScreen.js into my-app and render it from App.js
+cd my-app && npx expo start
+```
 
-This repository mainly serves as a workspace/index for app-development practice. See the `cooking app` submodule for the actual application code.
-
-## 👤 Author
+## Author
 
 **Raju Sharma** — B.Tech CSE '27, Delhi, India
 
